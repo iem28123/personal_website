@@ -1,1 +1,1 @@
-All files used to run the website are in the dist directory!
+Built with Vue (Vite MPA). Tic-Tac-Toe on index.html.
