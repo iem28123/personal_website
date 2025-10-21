@@ -1,1 +1,1 @@
-Built with Vue (Vite MPA). Tic-Tac-Toe on index.html.
+Live site: https://people.cs.ksu.edu/~memejia/
